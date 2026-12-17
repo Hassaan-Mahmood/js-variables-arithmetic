@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Variables and Arithmetic Practice</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<h1>Variables &amp; Arithmetic</h1>
+<p>Small JavaScript exercises with variables, user input, and everyday calculations. Every result prints on the page and in the console.</p>
+</header>
+<main>
+
+<section class="card">
+<h2>Profile Variables</h2>
+<p>Values stored in variables and printed on the page.</p>
+<pre>let name = "Hassaan";
+let age = 22;
+let city = "Karachi";</pre>
+<div class="output" id="profile-output" aria-live="polite"></div>
+</section>
+
+<section class="card">
+<h2>Arithmetic with Two Numbers</h2>
+<p>Enter two numbers to see the sum, difference, product, quotient, and remainder.</p>
+<div class="row">
+<div><label for="num1">First number</label><input id="num1" type="number" value="25"></div>
+<div><label for="num2">Second number</label><input id="num2" type="number" value="4"></div>
+</div>
+<button id="calc-btn" type="button">Calculate</button>
+<button id="prompt-btn" type="button" class="secondary">Run with prompt()</button>
+<div class="output" id="arith-output" aria-live="polite">Results will appear here.</div>
+</section>
+
+<section class="card">
+<h2>Area of a Rectangle</h2>
+<div class="row">
+<div><label for="length">Length</label><input id="length" type="number" min="0" value="12"></div>
+<div><label for="width">Width</label><input id="width" type="number" min="0" value="7"></div>
+</div>
+<button id="area-btn" type="button">Find area</button>
+<div class="output" id="area-output" aria-live="polite">Area = length &times; width.</div>
+</section>
+
+<section class="card">
+<h2>Celsius to Fahrenheit</h2>
+<label for="celsius">Temperature in Celsius (&deg;C)</label>
+<input id="celsius" type="number" value="37">
+<button id="temp-btn" type="button">Convert</button>
+<div class="output" id="temp-output" aria-live="polite">Formula: F = (C &times; 9/5) + 32.</div>
+</section>
+
+<section class="card wide">
+<h2>Total Marks &amp; Percentage</h2>
+<p>Enter marks for five subjects (each out of 100).</p>
+<div class="row">
+<div><label for="sub1">Subject 1</label><input id="sub1" type="number" min="0" max="100" value="85"></div>
+<div><label for="sub2">Subject 2</label><input id="sub2" type="number" min="0" max="100" value="78"></div>
+<div><label for="sub3">Subject 3</label><input id="sub3" type="number" min="0" max="100" value="92"></div>
+<div><label for="sub4">Subject 4</label><input id="sub4" type="number" min="0" max="100" value="88"></div>
+<div><label for="sub5">Subject 5</label><input id="sub5" type="number" min="0" max="100" value="76"></div>
+</div>
+<button id="marks-btn" type="button">Calculate total</button>
+<div class="output" id="marks-output" aria-live="polite">Your total and percentage will appear here.</div>
+</section>
+
+</main>
+<footer><p>Built with HTML, CSS, and JavaScript.</p></footer>
+</body>
+</html>
